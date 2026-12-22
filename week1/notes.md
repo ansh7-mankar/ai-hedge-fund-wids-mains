@@ -69,7 +69,3 @@ I learned how LangChain tool calling connects an LLM to Python functions, how Py
 I also learned that the choice of financial metric matters: profit margin is useful for comparing profitability, whereas debt-to-equity provides information about a company's financial leverage.
 
 The main takeaway is that an LLM becomes more useful when it can access external data, but its answers still require verification and appropriate financial interpretation.
-
-I learned how LangChain tool calling connects an LLM to Python functions, how Pydantic enforces structured responses, and why reliable data retrieval and validation are important when building financial AI agents.
-
-The main takeaway is that an LLM becomes more useful when it can access external data, but its answers still require verification.
