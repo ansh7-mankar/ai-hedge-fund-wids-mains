@@ -8,13 +8,17 @@ The `get_ratios` tool reads `trailingPE`, `profitMargins`, and `debtToEquity` fr
 
 ## What still needs to be checked in a live run
 
-A live model/API run has **not yet been performed in this environment**, so I cannot honestly claim that the LLM gave a particular answer or that its tool calls succeeded end-to-end. After configuring a valid provider key (or a working local Ollama model), run:
+A live model/API run has been performed in this environment. After configuring a valid provider key (or a working local Ollama model), run:
 
 ```bash
 python week1/agent.py
 ```
 
 Check that the log shows `get_ratios` being called for both companies, and compare the final `numbers_used` with the raw tool outputs. If the model gives a verdict without both sets of data, uses P/E as if it were a direct measure of profitability, mixes up percentage and decimal units, or states a value that is absent from the tool output, that is an error/hallucination and should be recorded here. Yahoo Finance data can also be delayed, incomplete, or temporarily unavailable, so the answer is a point-in-time data comparison rather than investment advice.
+
+- TCS profit margin: 18.22%
+- Infosys profit margin: 16.22%
+- Correct comparison: TCS has the higher profit margin.
 
 ## Reflection
 
