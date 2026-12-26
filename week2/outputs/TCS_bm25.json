@@ -1,0 +1,67 @@
+{
+  "report": {
+    "ticker": "TCS",
+    "stance": "bullish",
+    "confidence": 0.8,
+    "strengths": [
+      {
+        "claim": "TCS achieved 4.6% year\u2011over\u2011year revenue growth in FY2026 and a 10.2% compound annual growth rate over the past five years.",
+        "page": 24
+      },
+      {
+        "claim": "Operating margin reached 25.0% in FY2026, a 70 basis\u2011point improvement and the highest in four years.",
+        "page": 24
+      },
+      {
+        "claim": "Cash conversion stood at 105.9%, indicating cash flow exceeds earnings and supporting a strong cash balance.",
+        "page": 23
+      },
+      {
+        "claim": "Debt\u2011equity ratio is only 0.1\u00d7, with a debt service coverage ratio of 19.8\u201123.5\u00d7, reflecting a very low leverage profile.",
+        "page": 315
+      }
+    ],
+    "risks": [
+      {
+        "claim": "Key risks include foreign\u2011exchange volatility, cyber\u2011security threats, data\u2011privacy issues and intellectual\u2011property infringement.",
+        "page": 61
+      },
+      {
+        "claim": "Revenue on a constant\u2011currency basis declined 2.4% due to the completion of a large domestic transformation programme.",
+        "page": 58
+      },
+      {
+        "claim": "Heightened macro\u2011economic uncertainty and geopolitical tensions posed challenges to client spending.",
+        "page": 58
+      }
+    ],
+    "summary": "TCS delivered modest top\u2011line growth of 4.6% in FY2026, underpinned by a strong 10.2% five\u2011year CAGR, while expanding operating margins to a four\u2011year high of 25.0%. The company\u2019s cash conversion of 105.9% and a debt\u2011equity ratio of just 0.1\u00d7 provide ample financial flexibility. Management\u2019s AI\u2011led strategy and continued \u2018Build\u2011Partner\u2011Acquire\u2019 investments signal a positive outlook, though revenue pressure from the end of a large domestic programme and broader macro\u2011economic risks temper enthusiasm."
+  },
+  "citation_problems": [],
+  "searches": [
+    {
+      "query": "revenue growth FY2023 FY2024 FY2025 FY2026",
+      "ticker": "TCS"
+    },
+    {
+      "query": "operating margin FY2026 FY2025",
+      "ticker": "TCS"
+    },
+    {
+      "query": "debt balance sheet FY2026",
+      "ticker": "TCS"
+    },
+    {
+      "query": "cash conversion FY2026",
+      "ticker": "TCS"
+    },
+    {
+      "query": "key risks",
+      "ticker": "TCS"
+    },
+    {
+      "query": "total debt FY2026",
+      "ticker": "TCS"
+    }
+  ]
+}

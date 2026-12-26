@@ -1,0 +1,53 @@
+
+[
+  {
+    "question": "What was TCS's voluntary attrition rate in IT services in FY2026?",
+    "pages": [55],
+    "answer": "13.7%."
+  },
+  {
+    "question": "What percentage of energy use came from renewable sources?",
+    "pages": [44],
+    "answer": "79%."
+  },
+  {
+    "question": "What was the estimated impact on consolidated profit before tax from a 10% foreign currency movement in FY2026?",
+    "pages": [193],
+    "answer": "Approximately ₹713 crore."
+  },
+  {
+    "question": "What was the aggregate transaction price allocated to unsatisfied or partially satisfied performance obligations?",
+    "pages": [210],
+    "answer": "₹223,632 crore."
+  },
+  {
+    "question": "How much of TCS's IT services workforce voluntarily left during FY2026?",
+    "pages": [55],
+    "answer": "The voluntary attrition rate was 13.7%."
+  },
+  {
+    "question": "How much of the company's energy consumption was sourced renewably?",
+    "pages": [44],
+    "answer": "79%."
+  },
+  {
+    "question": "How could movements in major currencies affect TCS's international business?",
+    "pages": [193],
+    "answer": "Foreign exchange movements may affect international business revenue; TCS assesses and hedges part of its exposure using derivative instruments."
+  },
+  {
+    "question": "What financial risk does TCS identify from changes in foreign exchange rates?",
+    "pages": [193, 194],
+    "answer": "Currency movements can affect profit, other comprehensive income and equity."
+  },
+  {
+    "question": "Why does the report consider TCS relatively less exposed to interest rate risk?",
+    "pages": [194],
+    "answer": "Its investments are primarily in fixed-rate interest-bearing investments."
+  },
+  {
+    "question": "How does TCS manage the risk of customers or counterparties failing to meet their obligations?",
+    "pages": [194],
+    "answer": "It controls credit risk by continuously analysing credit limits and customer creditworthiness."
+  }
+]

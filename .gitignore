@@ -13,3 +13,8 @@ venv/
 
 .DS_Store
 Thumbs.db
+
+# Week 2 generated data
+data/*.pdf
+data/*/chunks.jsonl
+data/*/embeddings.npy
